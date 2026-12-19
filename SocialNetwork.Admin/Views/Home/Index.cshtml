@@ -1,0 +1,7 @@
+@{ ViewData["Title"] = "SuperAdmin panel"; }
+<h1>SuperAdmin panel</h1>
+<p>You are signed in to the administration application.</p>
+<form asp-controller="Account" asp-action="Logout" method="post">
+    @Html.AntiForgeryToken()
+    <button type="submit">Log out</button>
+</form>
